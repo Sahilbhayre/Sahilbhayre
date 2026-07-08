@@ -1,4 +1,3 @@
-google-site-verification: google5772efc2ec044367.html
 # Hi 👋, I'm Sahil Bhayre
 
 🎓 B.Tech CSE (AI/ML) Student at UIET, MDU Rohtak
