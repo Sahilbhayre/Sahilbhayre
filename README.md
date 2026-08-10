@@ -2,8 +2,6 @@
 
 🎓 B.Tech CSE (AI/ML) Student at UIET, MDU Rohtak
 
-💻 Aspiring Machine Learning Engineer
-
 🌱 Currently learning Machine Learning, Data Science, and AI
 
 ---
